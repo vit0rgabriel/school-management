@@ -27,10 +27,10 @@ const StudentSchema = new mongoose.Schema(
             trim: true
         },
     },
-    {
-        collection: "students",
-        timestamps: true
-    }
-)
+        {
+            collection: "students",
+            timestamps: true
+        }
+    )
 
-export default mongoose.model("Student", StudentSchema)
+    export default mongoose.model("Student", StudentSchema)
